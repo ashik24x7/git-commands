@@ -26,6 +26,8 @@ $git add * / $git add index.php 						--To add changes file into repository
 
 $git commit -m "Some message here"						--To commit changes
 
+$git commit -am "Some message here"           -- To add & commit change
+
 $git log /git log test.txt / $git log --author = "ashik"			--To see commit history 
 
 $git checkout fsd5934 / $git checkout fsd5934 test.txt				--To back into previous version
@@ -34,7 +36,7 @@ $git checkout master / $git checkout master -f					--To back into main version
 
 $git show fsd5934								--To see what we did in this commit
 
-$git
+$git diff     -- To show difference
 
 $git remote add origin/ashik https://github.com/ashik24x7/git-commands.git	--To add remote repository
 
@@ -57,6 +59,14 @@ $git checkout ashik								--To changes branch
 $git branch -d ashik								--To remove branch
 
 $git merge branch ashik								--To merge any branch with master branch 
+
+$git restore tmp.txt          --To restore file form staging
+
+$git restore --source=HEAD~1 tmp.txt   --Restore file from commit
+
+$git restore --source=master tmp.txt   --Restore file from master branch
+
+$git reset --hard HEAD~1      --Restore from commit and
 
 
 
